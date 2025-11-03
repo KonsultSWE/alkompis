@@ -1,0 +1,87 @@
+[
+  {
+    "id": 1,
+    "slug": "ikea-home-furniture-sale",
+    "title": "اكتشف عروض IKEA الحصرية",
+    "description": "أثبت منزلك بأسعار مميزة. عرض خاص لأسبوعين فقط!",
+    "brand": "IKEA",
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "logo": "🏠",
+    "bgColor": "from-blue-600 to-yellow-500",
+    "content": "اكتشف مجموعة واسعة من الأثاث والديكورات المنزلية في IKEA بأسعار مميزة. نحن نقدم لك حلولاً عملية وأنيقة لجعل منزلك أكثر راحة وجمالاً.\n\n**عروض خاصة:**\n- خصم يصل إلى 30% على مجموعات الأثاث\n- توصيل مجاني للطلبات الكبيرة\n- خدمة التجميع والتوصيل متاحة\n\n**لماذا تختار IKEA؟**\n- جودة عالية بأسعار معقولة\n- تصميمات عصرية وعملية\n- منتجات صديقة للبيئة\n- خدمة عملاء متميزة\n\nاحرص على زيارة متجرنا أو تصفح موقعنا الإلكتروني لاكتشاف أحدث العروض والمنتجات.",
+    "cta": "تسوق الآن",
+    "ctaLink": "https://www.ikea.com/se/ar/",
+    "publishedAt": "2024-01-15"
+  },
+  {
+    "id": 2,
+    "slug": "apollo-healthcare-services",
+    "title": "Apollo - صحة أفضل",
+    "description": "احصل على استشارة طبية فورية من منزلك. خدمة سريعة وموثوقة.",
+    "brand": "Apollo",
+    "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "logo": "🏥",
+    "bgColor": "from-green-600 to-emerald-500",
+    "content": "Apollo يوفر لك الوصول إلى الرعاية الصحية بسهولة ويسر. احصل على استشارات طبية فورية من المنزل دون الحاجة للانتظار.\n\n**خدماتنا:**\n- استشارات طبية عبر الإنترنت\n- وصفات طبية رقمية\n- متابعة صحية مستمرة\n- فريق طبي متخصص\n\n**مميزات Apollo:**\n- متاح على مدار الساعة\n- أسعار شفافة ومناسبة\n- خصوصية وأمان كاملين\n- خدمة باللغة العربية\n\nاحجز موعدك الآن واستمتع برعاية صحية متميزة من منزلك.",
+    "cta": "احجز موعد",
+    "ctaLink": "https://www.apollo.se/",
+    "publishedAt": "2024-01-16"
+  },
+  {
+    "id": 3,
+    "slug": "trygg-hansa-insurance",
+    "title": "Trygg-Hansa - تأمينك للأمان",
+    "description": "احمِ ما يهمك. تأمين شامل للسيارة والمنزل بأسعار تنافسية.",
+    "brand": "Trygg-Hansa",
+    "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "logo": "🛡️",
+    "bgColor": "from-blue-700 to-blue-500",
+    "content": "Trygg-Hansa توفر لك الحماية والأمان لجميع احتياجاتك التأمينية. نحن معك في كل خطوة.\n\n**أنواع التأمين:**\n- تأمين السيارات\n- تأمين المنزل والشقة\n- تأمين السفر\n- تأمين الحياة\n\n**لماذا Trygg-Hansa؟**\n- أكثر من 100 عام من الخبرة\n- أسعار تنافسية ومرونة في الدفع\n- خدمة عملاء باللغة العربية\n- تعويضات سريعة وموثوقة\n\nاحصل على عرض مجاني الآن واختار الخطة التي تناسبك.",
+    "cta": "احصل على عرض",
+    "ctaLink": "https://www.trygghansa.se/",
+    "publishedAt": "2024-01-17"
+  },
+  {
+    "id": 4,
+    "slug": "max-hamburgare-delicious-burger",
+    "title": "Max Hamburgare - طعم أصيل",
+    "description": "جرب البرجر الأفضل في السويد. خصم 20% على أول طلب.",
+    "brand": "Max",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "logo": "🍔",
+    "bgColor": "from-red-600 to-orange-500",
+    "content": "Max Hamburgare تقدم لك أفضل برجر في السويد. نستخدم لحوم سويدية طازجة ومكونات عالية الجودة.\n\n**عروضنا الخاصة:**\n- خصم 20% على أول طلب\n- وجبات عائلية بأسعار مميزة\n- خيارات نباتية متوفرة\n- توصيل سريع\n\n**مميزات Max:**\n- لحوم سويدية طبيعية 100%\n- خبز طازج يومياً\n- خضروات محلية\n- قائمة متنوعة للجميع\n\nاطلب الآن واستمتع بالطعم الأصيل!",
+    "cta": "اطلب الآن",
+    "ctaLink": "https://www.max.se/",
+    "publishedAt": "2024-01-18"
+  },
+  {
+    "id": 5,
+    "slug": "mcdonalds-daily-offers",
+    "title": "McDonald's - وجبة لذيذة",
+    "description": "استمتع بوجبتك المفضلة. عروض يومية لا تفوت!",
+    "brand": "McDonald's",
+    "image": "https://images.unsplash.com/photo-1596662951482-0c4ba0ad0d7d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "logo": "🍟",
+    "bgColor": "from-yellow-500 to-red-600",
+    "content": "McDonald's تقدم لك تجربة طعام لذيذة مع عروض يومية لا تفوت. من Big Mac إلى McNuggets، اكتشف قائمتنا المتنوعة.\n\n**عروضنا:**\n- وجبات بسعر واحد يومياً\n- خصومات حصرية عبر التطبيق\n- وجبات سعيدة للأطفال\n- قهوة مجانية مع الوجبات الكبيرة\n\n**طريقة الطلب:**\n- اطلب عبر التطبيق\n- اطلب من المتجر\n- اطلب عبر الإنترنت\n\nنوفر لك تجربة سريعة ولذيذة في كل مرة!",
+    "cta": "اطلب عبر التطبيق",
+    "ctaLink": "https://www.mcdonalds.com/se/sv-se.html",
+    "publishedAt": "2024-01-19"
+  },
+  {
+    "id": 6,
+    "slug": "stadium-sports-clothing",
+    "title": "Stadium - ملابس رياضية",
+    "description": "جاهز للياقة البدنية؟ ملابس رياضية بجودة عالية.",
+    "brand": "Stadium",
+    "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "logo": "👟",
+    "bgColor": "from-purple-600 to-pink-500",
+    "content": "Stadium توفر لك أفضل الملابس والأحذية الرياضية بأسعار مناسبة. احصل على كل ما تحتاجه لممارسة الرياضة بثقة.\n\n**منتجاتنا:**\n- ملابس رياضية عصرية\n- أحذية رياضية من أشهر الماركات\n- معدات رياضية\n- ملابس داخلية رياضية\n\n**مميزات Stadium:**\n- أسعار تنافسية\n- منتجات عالية الجودة\n- خيارات متنوعة للرجال والنساء\n- خدمة عملاء متميزة\n\nابدأ رحلتك الرياضية مع Stadium اليوم!",
+    "cta": "تسوق الآن",
+    "ctaLink": "https://www.stadium.se/",
+    "publishedAt": "2024-01-20"
+  }
+]
+

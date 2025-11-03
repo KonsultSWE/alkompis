@@ -1,0 +1,105 @@
+/* Print Styles for Article Pages */
+
+@media print {
+  * {
+    background: white !important;
+    color: black !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  body {
+    font-size: 12pt;
+    line-height: 1.6;
+    font-family: 'Tajawal', Arial, sans-serif;
+  }
+
+  /* Hide non-essential elements */
+  nav,
+  footer,
+  aside,
+  .no-print,
+  button,
+  .share-buttons,
+  .ad-card,
+  .newsletter-modal,
+  .search-modal {
+    display: none !important;
+  }
+
+  /* Article styling */
+  article {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  h1 {
+    font-size: 24pt;
+    margin-bottom: 12pt;
+    page-break-after: avoid;
+  }
+
+  h2 {
+    font-size: 18pt;
+    margin-top: 16pt;
+    margin-bottom: 8pt;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 14pt;
+    margin-top: 12pt;
+    margin-bottom: 6pt;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 8pt;
+    orphans: 3;
+    widows: 3;
+  }
+
+  img {
+    max-width: 100% !important;
+    height: auto !important;
+    page-break-inside: avoid;
+  }
+
+  /* Print header */
+  @page {
+    margin: 2cm;
+  }
+
+  /* URL after links */
+  a[href]:after {
+    content: ' (' attr(href) ')';
+    font-size: 9pt;
+    color: #666;
+  }
+
+  /* Avoid page breaks */
+  article {
+    page-break-inside: avoid;
+  }
+
+  /* Print footer */
+  .print-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 9pt;
+    color: #666;
+    border-top: 1pt solid #ccc;
+    padding-top: 5pt;
+  }
+
+  .print-url {
+    font-size: 9pt;
+    color: #666;
+    margin-top: 10pt;
+  }
+}
+
